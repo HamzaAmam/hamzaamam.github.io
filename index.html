@@ -1,100 +1,324 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Hamza Amam, mechanical engineering student at the University of South Carolina. Explore projects in CAD, Python numerical methods, and 3D design.">
-    <meta name="theme-color" content="#0B1020">
-    <title>Hamza Amam | Mechanical Engineering Student</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="assets/css/style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hamza Amam | Mechanical Engineering Student</title>
+<meta name="description" content="Hamza Amam is a mechanical engineering student at the University of South Carolina working in SOLIDWORKS, Creo, Python and MATLAB. Seeking Summer 2027 internships.">
+<meta property="og:title" content="Hamza Amam | Mechanical Engineering Student">
+<meta property="og:description" content="CAD design, simulation, and hands-on builds. Seeking Summer 2027 internships in automotive, aerospace, manufacturing, robotics and product design.">
+<meta property="og:url" content="https://hamzaamam.com">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#f4f6f9">
+<link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
-    <a class="skip-link" href="#main">Skip to content</a>
-    <header>
-        <nav class="container" aria-label="Main navigation">
-            <a class="brand" href="#home">Hamza Amam</a>
-            <ul>
-                <li><a href="#about">About</a></li>
-                <li><a href="#projects">Projects</a></li>
-                <li><a href="#skills">Skills</a></li>
-                <li><a href="#contact">Contact</a></li>
-            </ul>
-        </nav>
-    </header>
+<a class="skip" href="#main">Skip to content</a>
 
-    <main id="main" tabindex="-1">
-        <section id="home" class="hero container" aria-labelledby="hero-heading">
-            <div class="hero-content">
-                <p class="hero-tag">Mechanical Engineering Student</p>
-                <h1 id="hero-heading">I build software, CAD designs, and interactive experiences.</h1>
-                <p class="hero-description">Exploring Python, SOLIDWORKS, Blender, and robotics through engineering and design projects.</p>
-                <div class="hero-buttons">
-                    <a href="#projects" class="button">View Projects</a>
-                    <a href="#contact" class="button secondary">Contact Me</a>
-                </div>
-            </div>
-        </section>
+<header class="site-header">
+  <div class="wrap nav">
+    <a class="mark" href="#top" aria-label="Hamza Amam, back to top">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="13"/><path d="M16 1v30M1 16h30"/><circle cx="16" cy="16" r="4"/></svg>
+      <span>Hamza Amam</span>
+    </a>
+    <button class="menu-toggle" aria-expanded="false" aria-controls="menu">Menu</button>
+    <nav id="menu" aria-label="Main">
+      <a href="#work">Work</a>
+      <a href="#experience">Experience</a>
+      <a href="#skills">Skills</a>
+      <a href="#education">Education</a>
+      <a href="#contact">Contact</a>
+      <a class="nav-resume" href="resume/Hamza_Amam_Resume.pdf" target="_blank" rel="noopener">Resume (PDF)</a>
+    </nav>
+  </div>
+</header>
 
-        <section id="about" class="section container" aria-labelledby="about-heading">
-            <p class="eyebrow">About</p>
-            <h2 id="about-heading">About Me</h2>
-            <p class="section-description">I'm a Mechanical Engineering student at the University of South Carolina. I'm passionate about engineering design, Python programming, CAD modeling, Blender, and building things that solve real problems.</p>
-        </section>
+<main id="main">
 
-        <section id="projects" class="section container" aria-labelledby="projects-heading">
-            <p class="eyebrow">Engineering &amp; design</p>
-            <h2 id="projects-heading">Projects</h2>
-            <p class="section-description">Explore a published Python numerical-methods project alongside CAD and 3D design work in progress.</p>
-            <div class="project-grid">
-                <a class="card" href="https://github.com/HamzaAmam/solidworks-projects" aria-labelledby="gearbox-title gearbox-link" aria-describedby="gearbox-status gearbox-description">
-                    <span class="project-status" id="gearbox-status">In progress · unpublished</span>
-                    <h3 id="gearbox-title">Planetary Gearbox</h3>
-                    <p class="project-tools">SOLIDWORKS · CAD design</p>
-                    <p id="gearbox-description">Project files have not been uploaded. The SOLIDWORKS repository is currently empty.</p>
-                    <span class="card-link" id="gearbox-link">View SOLIDWORKS repository <span aria-hidden="true">↗</span></span>
-                </a>
-                <a class="card" href="https://github.com/HamzaAmam/python-projects" aria-labelledby="python-title python-link" aria-describedby="python-status python-description">
-                    <span class="project-status" id="python-status">Implemented · published</span>
-                    <h3 id="python-title">Nonlinear Equation Solver</h3>
-                    <p class="project-tools">Python · Numerical methods</p>
-                    <p id="python-description">Educational Python solver implementing bisection and Newton-Raphson, with worked examples for nonlinear spring deflection and liquid depth in a spherical tank. Includes iteration histories, automated tests, and a learning guide.</p>
-                    <span class="card-link" id="python-link">View solver on GitHub <span aria-hidden="true">↗</span></span>
-                </a>
-                <a class="card" href="https://github.com/HamzaAmam/blender-assets" aria-labelledby="blender-title blender-link" aria-describedby="blender-status blender-description">
-                    <span class="project-status" id="blender-status">In progress · unpublished</span>
-                    <h3 id="blender-title">Roblox Assets</h3>
-                    <p class="project-tools">Blender · Roblox Studio</p>
-                    <p id="blender-description">Repository setup has begun with a README. Models, renders, and Roblox assets have not been published yet.</p>
-                    <span class="card-link" id="blender-link">View Blender repository <span aria-hidden="true">↗</span></span>
-                </a>
-            </div>
-        </section>
+<!-- HERO: the page opens as a drawing sheet -->
+<section class="hero" id="top">
+  <div class="wrap"><div class="sheet">
+    <div class="sheet-zones" aria-hidden="true">
+      <span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span>
+    </div>
 
-        <section id="skills" class="section container" aria-labelledby="skills-heading">
-            <p class="eyebrow">Tools I use</p>
-            <h2 id="skills-heading">Skills</h2>
-            <ul class="skills-list">
-                <li>SOLIDWORKS</li>
-                <li>Python</li>
-                <li>Blender</li>
-                <li>Git</li>
-                <li>Roblox Studio</li>
-            </ul>
-        </section>
+    <div class="hero-copy">
+      <h1>I design parts in CAD, test them in simulation, and build things with my hands.</h1>
+      <p class="lead">Mechanical engineering student at the University of South Carolina, class of 2029. I work in Creo, SOLIDWORKS, Python and MATLAB, and I rebuilt a salvaged Corvette before my first semester.</p>
+      <p class="status"><span class="dot" aria-hidden="true"></span>Looking for Summer 2027 internships in automotive, aerospace, manufacturing, robotics or product design.</p>
+      <div class="actions">
+        <a class="btn btn-ink" href="#work">See my projects</a>
+        <a class="btn btn-line" href="mailto:hamzaamam0102@gmail.com">Email me</a>
+      </div>
+    </div>
 
-        <section id="contact" class="section container" aria-labelledby="contact-heading">
-            <p class="eyebrow">Get in touch</p>
-            <h2 id="contact-heading">Contact</h2>
-            <p class="section-description">Interested in engineering, design, or a collaboration? Send me an email.</p>
-            <a class="contact-link" href="mailto:hamzaamam0102@gmail.com">hamzaamam0102@gmail.com</a>
-        </section>
-    </main>
+    <figure class="hero-drawing" aria-label="Line drawing of a gate valve, front view">
+      <svg viewBox="0 0 420 420" class="valve" role="img" aria-hidden="true">
+        <g class="center">
+          <line x1="210" y1="20" x2="210" y2="372"/>
+          <line x1="40" y1="282" x2="380" y2="282"/>
+        </g>
+        <g class="outline">
+          <rect x="92" y="236" width="236" height="92" rx="4"/>
+          <rect x="72" y="204" width="20" height="156" rx="3"/>
+          <rect x="328" y="204" width="20" height="156" rx="3"/>
+          <path d="M172 236 V168 Q172 140 210 140 Q248 140 248 168 V236"/>
+          <rect x="152" y="160" width="116" height="16" rx="3"/>
+          <rect x="203" y="58" width="14" height="94" rx="2"/>
+          <rect x="130" y="46" width="160" height="14" rx="5"/>
+        </g>
+        <path class="gate" d="M186 238 H234 L228 312 Q210 326 192 312 Z"/>
+        <g class="hidden-lines">
+          <line x1="92" y1="250" x2="328" y2="250"/>
+          <line x1="92" y1="314" x2="328" y2="314"/>
+        </g>
+        <g class="dims">
+          <line x1="72" y1="392" x2="348" y2="392"/>
+          <line x1="72" y1="382" x2="72" y2="400"/><line x1="348" y1="382" x2="348" y2="400"/>
+          <path d="M232 296 L300 180 L380 180"/>
+          <path d="M290 53 L330 30 L384 30"/>
+        </g>
+        <g class="labels">
+          <text x="210" y="384" text-anchor="middle">face to face</text>
+          <text x="340" y="174">gate</text>
+          <text x="334" y="24">handwheel</text>
+        </g>
+      </svg>
+      <figcaption>Gate valve, front view. I led the Creo model, assembly and analysis.</figcaption>
+    </figure>
 
-    <footer class="container">
-        <p>Hamza Amam · Mechanical Engineering</p>
-    </footer>
+    <dl class="title-block">
+      <div><dt>Name</dt><dd>Hamza Amam</dd></div>
+      <div><dt>Program</dt><dd>B.S. Mechanical Engineering</dd></div>
+      <div><dt>School</dt><dd>University of South Carolina</dd></div>
+      <div><dt>Graduates</dt><dd>May 2029</dd></div>
+      <div><dt>Based in</dt><dd>Columbia, SC</dd></div>
+    </dl>
+  </div></div>
+</section>
+
+<!-- WORK -->
+<section class="section" id="work" aria-labelledby="work-h">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 id="work-h">Projects</h2>
+      <div class="filters" role="group" aria-label="Filter projects">
+        <button class="is-on" data-filter="all" aria-pressed="true">All</button>
+        <button data-filter="cad" aria-pressed="false">CAD &amp; analysis</button>
+        <button data-filter="code" aria-pressed="false">Software</button>
+        <button data-filter="build" aria-pressed="false">Hands-on</button>
+      </div>
+    </div>
+
+    <article class="feature" data-tags="build">
+      <div class="feature-body">
+        <p class="meta">Personal build, January to August 2025</p>
+        <h3>Restoring a salvage 1999 Corvette C5</h3>
+        <p>I bought a salvage C5 from a Copart auction and gave myself one deadline: it had to be road-ready before I moved to Columbia for school. I finished one day early and drove it to campus.</p>
+        <ul class="ticks">
+          <li>Swapped the LS1 engine and completed the drivetrain and mechanical reassembly</li>
+          <li>Converted the factory leaf-spring suspension to coilovers for better handling</li>
+          <li>Traced and repaired electrical faults, rewired circuits and replaced the headlight motors</li>
+          <li>Installed new brakes, wheels, suspension hardware, front bumper and driver-side fender</li>
+          <li>Did the bodywork, paint correction, transmission service and fluids</li>
+          <li>Ran the budget, parts sourcing and repair schedule myself</li>
+        </ul>
+      </div>
+      <dl class="spec">
+        <div><dt>Engine</dt><dd>LS1 swap</dd></div>
+        <div><dt>Suspension</dt><dd>Leaf spring to coilover</dd></div>
+        <div><dt>Timeline</dt><dd>8 months</dd></div>
+        <div><dt>Finished</dt><dd>1 day before deadline</dd></div>
+      </dl>
+    </article>
+
+    <article class="feature feature-media" data-tags="cad">
+      <div class="feature-body">
+        <p class="meta">Creo Parametric · Team lead, Spring 2026</p>
+        <h3>Gate valve design and analysis</h3>
+        <p>I led a five-person team through a full gate valve design and did most of the work myself: every part, the drawings, the assembly and the simulations. The goal was a valve that goes from fully open to fully closed in one turn of the handwheel.</p>
+        <ul class="ticks">
+          <li>Modeled the valve body, gate, handwheel, screws and nuts, using revolves, patterns and helical sweeps for the threads</li>
+          <li>Made dimensioned engineering drawings for every part</li>
+          <li>Assembled 43 components with pin and coincident constraints, then checked open and closed positions in section views</li>
+          <li>Ran static stress studies on the stainless steel body, the gate open and closed, and the handwheel, which showed the spokes as the weakest point</li>
+          <li>Ran a thermal study of hot fluid moving through the valve body</li>
+          <li>3D-printed the handwheel on a Bambu Lab X1E, tuning temperature and speed to print the spokes cleanly</li>
+        </ul>
+      </div>
+      <dl class="spec">
+        <div><dt>Software</dt><dd>Creo Parametric</dd></div>
+        <div><dt>Assembly</dt><dd>43 components</dd></div>
+        <div><dt>Studies</dt><dd>4 static, 1 thermal</dd></div>
+        <div><dt>Prototype</dt><dd>3D-printed handwheel</dd></div>
+        <div><dt>Team</dt><dd>5, I led</dd></div>
+      </dl>
+      <div class="gallery">
+        <figure><img src="assets/images/gate-valve-assembly.jpg" alt="Rendered gate valve assembly viewed down the bore, with the red gate inside" loading="lazy" width="784" height="1126"><figcaption>Final assembly</figcaption></figure>
+        <figure><img src="assets/images/gate-valve-section.jpg" alt="Cross-section views of the valve with the gate open and closed" loading="lazy" width="1262" height="872"><figcaption>Section views, gate open and closed</figcaption></figure>
+        <figure><img src="assets/images/gate-valve-static.jpg" alt="Displacement plot from a static analysis of the valve body" loading="lazy" width="884" height="1122"><figcaption>Static analysis of the body</figcaption></figure>
+        <figure><img src="assets/images/gate-valve-print.jpg" alt="Blue 3D-printed handwheel on a wooden table" loading="lazy" width="510" height="458"><figcaption>3D-printed handwheel</figcaption></figure>
+      </div>
+      <a class="link" href="https://github.com/HamzaAmam/gate-valve-cad-project" target="_blank" rel="noopener">View on GitHub</a>
+    </article>
+
+    <div class="projects">
+      <article class="project" data-tags="code">
+        <p class="meta">Python · Numerical methods</p>
+        <h3>Nonlinear equation solver</h3>
+        <p>Bisection and Newton-Raphson written from scratch, with iteration histories, input checks and 25 passing automated tests. Worked examples solve a nonlinear spring deflection and the liquid depth in a spherical tank.</p>
+        <a class="link" href="https://github.com/HamzaAmam/python-projects" target="_blank" rel="noopener">View on GitHub</a>
+      </article>
+
+      <article class="project" data-tags="code">
+        <p class="meta">Python · Personal project</p>
+        <h3>Virtual piano</h3>
+        <p>A keyboard-driven piano app that maps key presses to notes with real-time audio playback. My first real lesson in event-driven programming and debugging.</p>
+      </article>
+    </div>
+
+    <p class="more">More CAD work, Blender renders and notes are on <a href="https://github.com/HamzaAmam" target="_blank" rel="noopener">my GitHub</a>.</p>
+  </div>
+</section>
+
+<!-- EXPERIENCE -->
+<section class="section" id="experience" aria-labelledby="exp-h">
+  <div class="wrap">
+    <div class="section-head"><h2 id="exp-h">Experience</h2></div>
+    <ol class="timeline">
+      <li>
+        <p class="when">Aug 2026 to present</p>
+        <div>
+          <h3>AI Model Trainer, Mechanical Engineering</h3>
+          <p class="org">Handshake, contract, remote</p>
+          <p>I write and grade mechanical engineering tasks used to train AI systems. That means producing dimensioned drawings, building the matching 3D models in SOLIDWORKS, and creating reference solutions that check whether AI-generated CAD meets the required geometry, dimensions and manufacturing constraints.</p>
+        </div>
+      </li>
+      <li>
+        <p class="when">May to Aug 2026</p>
+        <div>
+          <h3>Passenger Service Agent</h3>
+          <p class="org">Superior Aircraft Services, Myrtle Beach</p>
+          <p>Moved passengers who needed mobility help through boarding and deplaning while coordinating with gate agents and airline crews, under TSA and airline safety procedures.</p>
+        </div>
+      </li>
+      <li>
+        <p class="when">Dec 2024 to Jan 2026</p>
+        <div>
+          <h3>Crew Member</h3>
+          <p class="org">Seven Brew Coffee</p>
+          <p>Kept quality and speed steady at a high-volume drive-thru and trained new crew members on drink standards and daily procedures.</p>
+        </div>
+      </li>
+      <li>
+        <p class="when">May 2023 to Jun 2024</p>
+        <div>
+          <h3>Barista</h3>
+          <p class="org">Starbucks</p>
+          <p>Made drinks to standard through peak rushes and handled inventory, equipment upkeep and store organization.</p>
+        </div>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section class="section" id="skills" aria-labelledby="skills-h">
+  <div class="wrap">
+    <div class="section-head"><h2 id="skills-h">Skills</h2></div>
+    <div class="skills">
+      <div>
+        <h3>Design and analysis</h3>
+        <ul class="tags">
+          <li>SOLIDWORKS 2025</li><li>Creo 10/11</li><li>Technical drawing</li><li>Static stress analysis</li><li>Thermal analysis</li><li>SketchUp</li><li>Blender</li><li>3D printing</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Programming</h3>
+        <ul class="tags">
+          <li>Python</li><li>MATLAB</li><li>Java</li><li>JavaScript</li><li>HTML/CSS</li><li>Git</li><li>LaTeX</li><li>Excel</li>
+        </ul>
+      </div>
+      <div>
+        <h3>In the shop</h3>
+        <ul class="tags">
+          <li>Engine swaps</li><li>Suspension</li><li>Electrical diagnosis</li><li>Brakes</li><li>Bodywork</li><li>Troubleshooting</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Languages</h3>
+        <ul class="tags">
+          <li>English, native</li><li>Moroccan Arabic, native</li><li>Spanish, working</li><li>French, elementary</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- EDUCATION -->
+<section class="section" id="education" aria-labelledby="edu-h">
+  <div class="wrap">
+    <div class="section-head"><h2 id="edu-h">Education</h2></div>
+    <div class="edu">
+      <div class="edu-main">
+        <h3>University of South Carolina</h3>
+        <p class="org">Molinaroli College of Engineering and Computing</p>
+        <p>B.S. Mechanical Engineering, expected May 2029</p>
+        <h4>Coursework</h4>
+        <p class="courses">Engineering Graphics &amp; CAD, Intro to Mechanical Engineering, Statics, Physics I, Differential Equations, Applied Numerical Methods, Electrical Engineering, Intro to Computer Science</p>
+      </div>
+      <div class="edu-side">
+        <h4>Certifications</h4>
+        <ul class="plain">
+          <li>Harvard CS50: Introduction to Programming with Python, 2026</li>
+          <li>OSHA 10</li>
+          <li>CPR</li>
+          <li>Certified SOLIDWORKS Associate (CSWA), in progress</li>
+        </ul>
+        <h4>Recognition</h4>
+        <ul class="plain">
+          <li>1st place, Technology Student Association mechanical engineering competition</li>
+        </ul>
+        <h4>Organizations</h4>
+        <ul class="plain">
+          <li>Engineers Without Borders</li>
+          <li>Carolina Automotive Club</li>
+          <li>Theme Park Engineering and Design Group</li>
+          <li>Carolina Sales Institute</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="section contact" id="contact" aria-labelledby="contact-h">
+  <div class="wrap">
+    <h2 id="contact-h">Hiring for summer 2027? Let's talk.</h2>
+    <p class="lead">The fastest way to reach me is email. I usually reply within a day.</p>
+    <ul class="contact-list">
+      <li><span>Email</span><a href="mailto:hamzaamam0102@gmail.com">hamzaamam0102@gmail.com</a></li>
+      <li><span>School email</span><a href="mailto:amam@email.sc.edu">amam@email.sc.edu</a></li>
+      <li><span>LinkedIn</span><a href="https://www.linkedin.com/in/hamza-amam/" target="_blank" rel="noopener">linkedin.com/in/hamza-amam</a></li>
+      <li><span>GitHub</span><a href="https://github.com/HamzaAmam" target="_blank" rel="noopener">github.com/HamzaAmam</a></li>
+      <li><span>Resume</span><a href="resume/Hamza_Amam_Resume.pdf" target="_blank" rel="noopener">Download PDF</a></li>
+    </ul>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p>&copy; <span id="year">2026</span> Hamza Amam. Hand-coded in HTML, CSS and JavaScript.</p>
+    <a href="#top">Back to top</a>
+  </div>
+</footer>
+
+<script src="assets/js/script.js"></script>
 </body>
 </html>
