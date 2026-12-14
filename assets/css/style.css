@@ -437,3 +437,22 @@ h4 { font-size: var(--t-base); font-weight: 700; margin: 1.5rem 0 .5rem; }
   .js .valve .outline > * { stroke-dashoffset: 0; }
   .js .valve .gate, .js .valve .hidden-lines, .js .valve .center, .js .valve .dims, .js .valve .labels { opacity: 1; }
 }
+
+/* ---------- project page media ---------- */
+.proj-media { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; margin-top: 1.5rem; }
+.proj-media figure { margin: 0; }
+.proj-media img, .proj-media video {
+  width: 100%; height: auto; aspect-ratio: 3 / 4; object-fit: cover;
+  border: 1px solid var(--rule); border-radius: 3px; background: #eef1f5; display: block;
+}
+.proj-media .wide { grid-column: span 2; }
+.proj-media .wide img { aspect-ratio: 1200 / 699; }
+.proj-media .wide { align-self: start; }
+.proj-media figcaption { font-size: var(--t-sm); color: var(--graphite); margin-top: .45rem; }
+.proj-section { margin-top: 3rem; }
+.proj-section h2 { font-size: var(--t-lg); margin-bottom: .75rem; }
+.proj-section > p { max-width: 42em; }
+@media (max-width: 760px) {
+  .proj-media { grid-template-columns: 1fr 1fr; }
+  .proj-media .wide { grid-column: 1 / -1; }
+}
