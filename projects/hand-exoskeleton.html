@@ -3,9 +3,10 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Assistive Hand Exoskeleton | Hamza Amam</title>
+<title>GripAssist Hand Exoskeleton | Hamza Amam</title>
 <meta name="description" content="A low-cost, tendon-driven assistive glove built with servos, an Arduino and 3D-printed parts. Project by Hamza Amam, mechanical engineering student at the University of South Carolina.">
-<meta property="og:title" content="Assistive Hand Exoskeleton | Hamza Amam">
+<meta property="og:title" content="GripAssist Hand Exoskeleton | Hamza Amam">
+<meta property="og:image" content="https://hamzaamam.com/assets/images/exo/glove.jpg">
 <meta property="og:description" content="A servo-driven, cable-actuated glove that opens and closes the hand. Working prototype.">
 <meta property="og:url" content="https://hamzaamam.com/projects/hand-exoskeleton.html">
 <meta property="og:type" content="article">
@@ -40,39 +41,68 @@
 <main id="main">
 <section class="section" style="border-top:0">
   <div class="wrap">
-    <p class="meta"><a href="../#work">Projects</a> / Assistive hand exoskeleton</p>
+    <p class="meta"><a href="../#work">Projects</a> / GripAssist hand exoskeleton</p>
 
     <article class="feature" style="border-top:0">
       <div class="feature-body">
         <p class="meta">Arduino · 3D printing · Personal project, 2026 to present</p>
-        <h1 style="font-size:var(--t-xl);line-height:1.08;margin-bottom:1rem">Assistive hand exoskeleton</h1>
+        <h1 style="font-size:var(--t-xl);line-height:1.08;margin-bottom:1rem">GripAssist: an assistive hand exoskeleton</h1>
         <p class="lead">A low-cost, tendon-driven glove that helps people with limited hand function open and close their fingers. I designed it, printed it, wired it and programmed it, and the prototype works.</p>
 
         <h2 style="font-size:var(--t-md);margin-top:2.5rem">The problem</h2>
         <p>People recovering from a stroke or living with hand weakness often can't open or close their fingers on their own. Commercial assistive gloves exist, but they are expensive. I wanted to see how far I could get with hobby servos, an Arduino and a 3D printer.</p>
 
         <h2 style="font-size:var(--t-md);margin-top:2rem">How it works</h2>
-        <p>Each finger wears a ring. Cables run from the rings along the glove, like tendons, back to servo motors. When a servo turns, it pulls its cable and moves the finger. The Arduino runs the sequence that drives the servos to open and close the hand.</p>
+        <p>Each finger wears printed rings. Cables run from the rings along the back of the glove, like tendons, then through flexible sheaths to a printed housing that holds the servo motors and three cable spools. When a servo turns its spool, it reels in the cable and moves the fingers. The Arduino runs the sequence that drives the servos to open and close the hand.</p>
 
         <h2 style="font-size:var(--t-md);margin-top:2rem">What I built</h2>
         <ul class="ticks">
-          <li>Designed and 3D-printed the structural parts that mount the servos and route the cables</li>
+          <li>Designed and 3D-printed the servo housing, cable spools, finger rings and electronics enclosure</li>
           <li>Soldered and wired the servo and Arduino control electronics</li>
           <li>Programmed the actuation sequence that opens and closes the fingers</li>
           <li>Assembled and tested a working prototype</li>
         </ul>
 
-        <h2 style="font-size:var(--t-md);margin-top:2rem">What's next</h2>
-        <p>Photos, video and CAD of the build are coming to this page.</p>
       </div>
       <dl class="spec">
         <div><dt>Controller</dt><dd>Arduino</dd></div>
         <div><dt>Actuation</dt><dd>Servo-pulled cables</dd></div>
         <div><dt>Structure</dt><dd>3D-printed parts</dd></div>
         <div><dt>Electronics</dt><dd>Hand-soldered</dd></div>
+        <div><dt>Revision</dt><dd>v3</dd></div>
+        <div><dt>Printer</dt><dd>Creality Ender-3 V3 SE</dd></div>
+        <div><dt>Material</dt><dd>PLA, 0.2 mm layers</dd></div>
         <div><dt>Status</dt><dd>Working prototype</dd></div>
       </dl>
     </article>
+
+    <div class="proj-section">
+      <h2>The prototype</h2>
+      <div class="proj-media">
+        <figure><img src="../assets/images/exo/glove.jpg" alt="Black glove with white 3D-printed rings on each finger and thin cables running along the back of the hand" width="900" height="1200"><figcaption>Rings and cables on the glove</figcaption></figure>
+        <figure><video src="../assets/video/glove-test-short.mp4" poster="../assets/images/exo/glove-test-short-poster.jpg" autoplay muted loop playsinline aria-label="Short clip of the glove on the bench, wired to the control electronics"></video><figcaption>Bench test, wired to the electronics</figcaption></figure>
+        <figure><video src="../assets/video/glove-test.mp4" poster="../assets/images/exo/glove-test-poster.jpg" controls muted playsinline preload="none" aria-label="Longer clip of the glove being tested on the bench"></video><figcaption>Longer test clip</figcaption></figure>
+      </div>
+    </div>
+
+    <div class="proj-section">
+      <h2>Printed parts</h2>
+      <p>Every structural part is printed in PLA: the servo housing and lid, three cable spools, the finger rings, a cable guide and the electronics enclosure.</p>
+      <div class="proj-media">
+        <figure class="wide"><img src="../assets/images/exo/slicer.jpg" alt="Slicer software showing the GripAssist v3 spools and rings laid out on the print bed" loading="lazy" width="1200" height="699"><figcaption>Slicing the v3 spools and rings</figcaption></figure>
+        <figure><img src="../assets/images/exo/parts.jpg" alt="All printed parts laid flat on a black table: servo housing, lid, three spools, rings, cable guide and enclosure" loading="lazy" width="900" height="1200"><figcaption>The full set of printed parts</figcaption></figure>
+        <figure><img src="../assets/images/exo/printer.jpg" alt="Creality Ender-3 V3 SE printer in a lab with spools and rings on the bed" loading="lazy" width="675" height="1200"><figcaption>Printing spools and rings</figcaption></figure>
+      </div>
+    </div>
+
+    <div class="proj-section">
+      <h2>What went wrong</h2>
+      <p>Not every print made it. Some runs failed partway through and turned into a tangle of filament, which cost me hours of print time and plastic.</p>
+      <div class="proj-media">
+        <figure><img src="../assets/images/exo/failed-print.jpg" alt="Tangle of loose filament hanging from the printer nozzle after a failed print" loading="lazy" width="900" height="1200"><figcaption>Failed print, filament stuck to the nozzle</figcaption></figure>
+        <figure><img src="../assets/images/exo/failed-print-2.jpg" alt="Failed print debris left on the printer bed" loading="lazy" width="900" height="1200"><figcaption>What was left on the bed</figcaption></figure>
+      </div>
+    </div>
 
     <p class="more"><a href="../#work">Back to all projects</a></p>
   </div>
