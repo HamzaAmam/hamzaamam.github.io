@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Hamza Amam | Mechanical Engineering Student</title>
-<meta name="description" content="Hamza Amam is a mechanical engineering student at the University of South Carolina working in SOLIDWORKS, Creo, Python and MATLAB. Seeking Summer 2027 internships.">
+<meta name="description" content="Hamza Amam is a mechanical engineering student at the University of South Carolina working in SOLIDWORKS, Creo, Arduino, Python and MATLAB. Seeking Summer 2027 internships.">
 <meta property="og:title" content="Hamza Amam | Mechanical Engineering Student">
 <meta property="og:description" content="CAD design, simulation, and hands-on builds. Seeking Summer 2027 internships in automotive, aerospace, manufacturing, robotics and product design.">
 <meta property="og:url" content="https://hamzaamam.com">
@@ -48,7 +48,7 @@
 
     <div class="hero-copy">
       <h1>I design parts in CAD, test them in simulation, and build things with my hands.</h1>
-      <p class="lead">Mechanical engineering student at the University of South Carolina, class of 2029. I work in Creo, SOLIDWORKS, Python and MATLAB, and I rebuilt a salvaged Corvette before my first semester.</p>
+      <p class="lead">Mechanical engineering student at the University of South Carolina, class of 2029. I work in Creo, SOLIDWORKS, Python and MATLAB. Right now I'm building a servo-driven assistive hand exoskeleton, and before my first semester I rebuilt a salvaged Corvette.</p>
       <p class="status"><span class="dot" aria-hidden="true"></span>Looking for Summer 2027 internships in automotive, aerospace, manufacturing, robotics or product design.</p>
       <div class="actions">
         <a class="btn btn-ink" href="#work">See my projects</a>
@@ -114,11 +114,31 @@
       </div>
     </div>
 
+    <article class="feature" data-tags="build code">
+      <div class="feature-body">
+        <p class="meta">Arduino · 3D printing · Personal project, 2026 to present</p>
+        <h3>Assistive hand exoskeleton</h3>
+        <p>A low-cost, tendon-driven glove for people with limited hand function. Rings on each finger are tied to cables, and servo motors pull those cables to open and close the hand. I have a working prototype and I'm still iterating on it.</p>
+        <ul class="ticks">
+          <li>Designed and 3D-printed the structural parts that hold the servos and route the cables</li>
+          <li>Soldered and wired the servo and Arduino control electronics</li>
+          <li>Programmed the actuation sequence that opens and closes the fingers</li>
+        </ul>
+        <a class="link" href="projects/hand-exoskeleton.html">Read the project page</a>
+      </div>
+      <dl class="spec">
+        <div><dt>Controller</dt><dd>Arduino</dd></div>
+        <div><dt>Actuation</dt><dd>Servo-pulled cables</dd></div>
+        <div><dt>Structure</dt><dd>3D-printed parts</dd></div>
+        <div><dt>Status</dt><dd>Working prototype</dd></div>
+      </dl>
+    </article>
+
     <article class="feature" data-tags="build">
       <div class="feature-body">
         <p class="meta">Personal build, January to August 2025</p>
         <h3>Restoring a salvage 1999 Corvette C5</h3>
-        <p>I bought a salvage C5 from a Copart auction and gave myself one deadline: it had to be road-ready before I moved to Columbia for school. I finished one day early and drove it to campus.</p>
+        <p>I bought a wrecked, salvage-title C5 from a Copart auction for $4,000 and gave myself one deadline: it had to be road-ready before I moved to Columbia for school. I finished one day early and drove it to campus. With about $4,000 in parts and repairs, I later sold it for $13,000.</p>
         <ul class="ticks">
           <li>Swapped the LS1 engine and completed the drivetrain and mechanical reassembly</li>
           <li>Converted the factory leaf-spring suspension to coilovers for better handling</li>
@@ -133,12 +153,14 @@
         <div><dt>Suspension</dt><dd>Leaf spring to coilover</dd></div>
         <div><dt>Timeline</dt><dd>8 months</dd></div>
         <div><dt>Finished</dt><dd>1 day before deadline</dd></div>
+        <div><dt>Total cost</dt><dd>$8,000</dd></div>
+        <div><dt>Sold for</dt><dd>$13,000</dd></div>
       </dl>
     </article>
 
     <article class="feature feature-media" data-tags="cad">
       <div class="feature-body">
-        <p class="meta">Creo Parametric · Team lead, Spring 2026</p>
+        <p class="meta">Creo Parametric · Team lead, February to March 2026</p>
         <h3>Gate valve design and analysis</h3>
         <p>I led a five-person team through a full gate valve design and did most of the work myself: every part, the drawings, the assembly and the simulations. The goal was a valve that goes from fully open to fully closed in one turn of the handwheel.</p>
         <ul class="ticks">
@@ -173,12 +195,6 @@
         <p>Bisection and Newton-Raphson written from scratch, with iteration histories, input checks and 25 passing automated tests. Worked examples solve a nonlinear spring deflection and the liquid depth in a spherical tank.</p>
         <a class="link" href="https://github.com/HamzaAmam/python-projects" target="_blank" rel="noopener">View on GitHub</a>
       </article>
-
-      <article class="project" data-tags="code">
-        <p class="meta">Python · Personal project</p>
-        <h3>Virtual piano</h3>
-        <p>A keyboard-driven piano app that maps key presses to notes with real-time audio playback. My first real lesson in event-driven programming and debugging.</p>
-      </article>
     </div>
 
     <p class="more">More CAD work, Blender renders and notes are on <a href="https://github.com/HamzaAmam" target="_blank" rel="noopener">my GitHub</a>.</p>
@@ -191,11 +207,11 @@
     <div class="section-head"><h2 id="exp-h">Experience</h2></div>
     <ol class="timeline">
       <li>
-        <p class="when">Aug 2026 to present</p>
+        <p class="when">Aug to Nov 2026</p>
         <div>
           <h3>AI Model Trainer, Mechanical Engineering</h3>
           <p class="org">Handshake, contract, remote</p>
-          <p>I write and grade mechanical engineering tasks used to train AI systems. That means producing dimensioned drawings, building the matching 3D models in SOLIDWORKS, and creating reference solutions that check whether AI-generated CAD meets the required geometry, dimensions and manufacturing constraints.</p>
+          <p>Built more than 12 SOLIDWORKS models with fully dimensioned drawings, then wrote the part breakdowns and blueprints that AI models used to recreate them. Graded the AI-recreated parts against my reference models for geometry, dimensional accuracy and manufacturability.</p>
         </div>
       </li>
       <li>
@@ -209,8 +225,8 @@
       <li>
         <p class="when">Dec 2024 to Jan 2026</p>
         <div>
-          <h3>Crew Member</h3>
-          <p class="org">Seven Brew Coffee</p>
+          <h3>Crew Member and New-Hire Trainer</h3>
+          <p class="org">7 Brew Coffee</p>
           <p>Kept quality and speed steady at a high-volume drive-thru and trained new crew members on drink standards and daily procedures.</p>
         </div>
       </li>
@@ -234,7 +250,7 @@
       <div>
         <h3>Design and analysis</h3>
         <ul class="tags">
-          <li>SOLIDWORKS 2025</li><li>Creo 10/11</li><li>Technical drawing</li><li>Static stress analysis</li><li>Thermal analysis</li><li>SketchUp</li><li>Blender</li><li>3D printing</li>
+          <li>SOLIDWORKS 2025</li><li>Creo 10/11</li><li>Technical drawing</li><li>Static stress analysis</li><li>Thermal analysis</li><li>SketchUp</li><li>Blender</li><li>3D printing (Bambu Lab X1E)</li>
         </ul>
       </div>
       <div>
@@ -246,13 +262,13 @@
       <div>
         <h3>In the shop</h3>
         <ul class="tags">
-          <li>Engine swaps</li><li>Suspension</li><li>Electrical diagnosis</li><li>Brakes</li><li>Bodywork</li><li>Troubleshooting</li>
+          <li>Arduino</li><li>Soldering</li><li>Engine swaps</li><li>Suspension</li><li>Electrical diagnosis</li><li>Brakes</li><li>Bodywork</li><li>Troubleshooting</li>
         </ul>
       </div>
       <div>
         <h3>Languages</h3>
         <ul class="tags">
-          <li>English, native</li><li>Moroccan Arabic, native</li><li>Spanish, working</li><li>French, elementary</li>
+          <li>English, fluent</li><li>Arabic, conversational</li><li>Spanish, working</li>
         </ul>
       </div>
     </div>
@@ -268,8 +284,11 @@
         <h3>University of South Carolina</h3>
         <p class="org">Molinaroli College of Engineering and Computing</p>
         <p>B.S. Mechanical Engineering, expected May 2029</p>
-        <h4>Coursework</h4>
-        <p class="courses">Engineering Graphics &amp; CAD, Intro to Mechanical Engineering, Statics, Physics I, Differential Equations, Applied Numerical Methods, Electrical Engineering, Intro to Computer Science</p>
+        <p>Dean's List, Fall 2025 · SC LIFE Scholarship</p>
+        <h4>Completed coursework</h4>
+        <p class="courses">Introduction to CAD, Introduction to Mechanical Engineering, Scientific Programming (Python), Physics I with Lab, Calculus II, General Chemistry I with Lab</p>
+        <h4>Spring 2027</h4>
+        <p class="courses">Statics, Thermodynamics, Applied Numerical Methods, Vector Calculus</p>
       </div>
       <div class="edu-side">
         <h4>Certifications</h4>
@@ -277,7 +296,7 @@
           <li>Harvard CS50: Introduction to Programming with Python, 2026</li>
           <li>OSHA 10</li>
           <li>CPR</li>
-          <li>Certified SOLIDWORKS Associate (CSWA), in progress</li>
+          <li>Certified SOLIDWORKS Associate (CSWA), expected Feb 2027</li>
         </ul>
         <h4>Recognition</h4>
         <ul class="plain">
