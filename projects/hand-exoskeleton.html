@@ -45,19 +45,20 @@
 
     <article class="feature" style="border-top:0">
       <div class="feature-body">
-        <p class="meta">Arduino · 3D printing · Personal project, 2026 to present</p>
+        <p class="meta">SOLIDWORKS · Arduino · 3D printing · Personal project, 2026 to present</p>
         <h1 style="font-size:var(--t-xl);line-height:1.08;margin-bottom:1rem">GripAssist: an assistive hand exoskeleton</h1>
-        <p class="lead">A low-cost, tendon-driven glove that helps people with limited hand function open and close their fingers. I designed it, printed it, wired it and programmed it, and the prototype works.</p>
+        <p class="lead">A tendon-driven glove that helps people with limited hand function open and close their fingers, built for about $16 in parts. I designed every part in SOLIDWORKS, printed it, wired it and programmed it, and the prototype works.</p>
 
         <h2 style="font-size:var(--t-md);margin-top:2.5rem">The problem</h2>
         <p>People recovering from a stroke or living with hand weakness often can't open or close their fingers on their own. Commercial assistive gloves exist, but they are expensive. I wanted to see how far I could get with hobby servos, an Arduino and a 3D printer.</p>
 
         <h2 style="font-size:var(--t-md);margin-top:2rem">How it works</h2>
-        <p>Each finger wears printed rings. Cables run from the rings along the back of the glove, like tendons, then through flexible sheaths to a printed housing that holds the servo motors and three cable spools. When a servo turns its spool, it reels in the cable and moves the fingers. The Arduino runs the sequence that drives the servos to open and close the hand.</p>
+        <p>Each finger wears printed rings. Cables run from the rings along the back of the glove, like tendons, then through flexible sheaths to a printed housing that holds the servo motors and three cable spools. When a servo turns its spool, it reels in the cable and moves the fingers. There are three servos: one for the thumb, one for the index finger, and one that moves the middle, ring and pinky fingers together. The Arduino runs the sequence that drives them to open and close the hand.</p>
 
         <h2 style="font-size:var(--t-md);margin-top:2rem">What I built</h2>
         <ul class="ticks">
-          <li>Designed and 3D-printed the servo housing, cable spools, finger rings and electronics enclosure</li>
+          <li>Designed every part in SOLIDWORKS: the servo housing, cable spools, finger rings and electronics enclosure</li>
+          <li>3D-printed them in PLA on the school's printers</li>
           <li>Soldered and wired the servo and Arduino control electronics</li>
           <li>Programmed the actuation sequence that opens and closes the fingers</li>
           <li>Assembled and tested a working prototype</li>
@@ -66,7 +67,9 @@
       </div>
       <dl class="spec">
         <div><dt>Controller</dt><dd>Arduino</dd></div>
-        <div><dt>Actuation</dt><dd>Servo-pulled cables</dd></div>
+        <div><dt>Actuation</dt><dd>3 servos, cable-driven</dd></div>
+        <div><dt>CAD</dt><dd>SOLIDWORKS</dd></div>
+        <div><dt>Parts cost</dt><dd>About $16</dd></div>
         <div><dt>Structure</dt><dd>3D-printed parts</dd></div>
         <div><dt>Electronics</dt><dd>Hand-soldered</dd></div>
         <div><dt>Revision</dt><dd>v3</dd></div>
