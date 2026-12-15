@@ -116,19 +116,21 @@
 
     <article class="feature" data-tags="build code">
       <div class="feature-body">
-        <p class="meta">Arduino · 3D printing · Personal project, 2026 to present</p>
-        <h3>GripAssist: assistive hand exoskeleton</h3>
-        <p>A low-cost, tendon-driven glove for people with limited hand function. Rings on each finger are tied to cables, and servo motors pull those cables to open and close the hand. I have a working prototype and I'm still iterating on it.</p>
+        <p class="meta">SOLIDWORKS · Arduino · 3D printing · Personal project, 2026 to present</p>
+        <h3>GripAssist: EMG-controlled hand exoskeleton</h3>
+        <p>A tendon-driven glove for people with limited hand function, built for about $20 in parts. An EMG sensor reads the wearer's forearm muscles, and three servos reel in cables to close the thumb, the index finger and the other three fingers. I designed every part in SOLIDWORKS, and the prototype works.</p>
         <ul class="ticks">
-          <li>Designed and 3D-printed the structural parts that hold the servos and route the cables</li>
-          <li>Soldered and wired the servo and Arduino control electronics</li>
-          <li>Programmed the actuation sequence that opens and closes the fingers</li>
+          <li>Designed the servo housing, spools, rings and enclosure in SOLIDWORKS and 3D-printed them</li>
+          <li>Wired the Arduino, EMG sensor and servos</li>
+          <li>Programmed the control logic that turns a muscle squeeze into servo motion</li>
         </ul>
         <a class="link" href="projects/hand-exoskeleton.html">See photos, video and the full build</a>
       </div>
       <dl class="spec">
+        <div><dt>Input</dt><dd>EMG muscle sensor</dd></div>
         <div><dt>Controller</dt><dd>Arduino</dd></div>
-        <div><dt>Actuation</dt><dd>Servo-pulled cables</dd></div>
+        <div><dt>Actuation</dt><dd>3 servos, cable-driven</dd></div>
+        <div><dt>Parts cost</dt><dd>About $20</dd></div>
         <div><dt>Structure</dt><dd>3D-printed parts</dd></div>
         <div><dt>Status</dt><dd>Working prototype</dd></div>
       </dl>
