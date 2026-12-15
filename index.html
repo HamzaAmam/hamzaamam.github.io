@@ -117,16 +117,17 @@
     <article class="feature" data-tags="build code">
       <div class="feature-body">
         <p class="meta">SOLIDWORKS · Arduino · 3D printing · Personal project, 2026 to present</p>
-        <h3>GripAssist: assistive hand exoskeleton</h3>
-        <p>A tendon-driven glove for people with limited hand function, built for about $16 in parts. Rings on each finger are tied to cables, and three servos reel them in to move the thumb, the index finger and the other three fingers. I designed every part in SOLIDWORKS, and the prototype works.</p>
+        <h3>GripAssist: EMG-controlled hand exoskeleton</h3>
+        <p>A tendon-driven glove for people with limited hand function, built for about $16 in parts. An EMG sensor reads the wearer's forearm muscles, and three servos reel in cables to close the thumb, the index finger and the other three fingers. I designed every part in SOLIDWORKS, and the prototype works.</p>
         <ul class="ticks">
           <li>Designed the servo housing, spools, rings and enclosure in SOLIDWORKS and 3D-printed them</li>
-          <li>Soldered and wired the servo and Arduino control electronics</li>
-          <li>Programmed the actuation sequence that opens and closes the fingers</li>
+          <li>Wired the Arduino, EMG sensor and servos</li>
+          <li>Programmed the control logic that turns a muscle squeeze into servo motion</li>
         </ul>
         <a class="link" href="projects/hand-exoskeleton.html">See photos, video and the full build</a>
       </div>
       <dl class="spec">
+        <div><dt>Input</dt><dd>EMG muscle sensor</dd></div>
         <div><dt>Controller</dt><dd>Arduino</dd></div>
         <div><dt>Actuation</dt><dd>3 servos, cable-driven</dd></div>
         <div><dt>Parts cost</dt><dd>About $16</dd></div>
