@@ -4,10 +4,10 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>GripAssist EMG-Controlled Hand Exoskeleton | Hamza Amam</title>
-<meta name="description" content="A low-cost, tendon-driven assistive glove built with servos, an Arduino and 3D-printed parts. Project by Hamza Amam, mechanical engineering student at the University of South Carolina.">
+<meta name="description" content="A low-cost, EMG-controlled glove exoskeleton built with an ESP32, three servos and 3D-printed parts. Project by Hamza Amam, mechanical engineering student at the University of South Carolina.">
 <meta property="og:title" content="GripAssist Hand Exoskeleton | Hamza Amam">
 <meta property="og:image" content="https://hamzaamam.com/assets/images/exo/glove.jpg">
-<meta property="og:description" content="A servo-driven, cable-actuated glove that opens and closes the hand. Working prototype.">
+<meta property="og:description" content="A muscle-controlled glove with three powered motions, built from about $130 in parts.">
 <meta property="og:url" content="https://hamzaamam.com/projects/hand-exoskeleton.html">
 <meta property="og:type" content="article">
 <meta name="theme-color" content="#f4f6f9">
@@ -45,40 +45,50 @@
 
     <article class="feature" style="border-top:0">
       <div class="feature-body">
-        <p class="meta">SOLIDWORKS · Arduino · 3D printing · Personal project, Sep 2026 to present</p>
+        <p class="meta">SOLIDWORKS · ESP32 · C++ · 3D printing · Sep 2026 to present</p>
         <h1 style="font-size:var(--t-xl);line-height:1.08;margin-bottom:1rem">GripAssist: an EMG-controlled hand exoskeleton</h1>
-        <p class="lead">A tendon-driven glove that closes the hand when the wearer flexes their forearm muscles, built for about $20 in parts. I designed every part in SOLIDWORKS, printed it, wired it and programmed it, and the prototype works.</p>
+        <p class="lead">A battery-powered glove with three powered motions (grip, index finger and thumb) that adds grip strength when the wearer squeezes. It was built from about $130 in parts, against roughly $7,000 for the cheapest commercial glove.</p>
 
         <h2 style="font-size:var(--t-md);margin-top:2.5rem">The problem</h2>
-        <p>People recovering from a stroke or living with hand weakness often can't open or close their fingers on their own. Commercial assistive gloves exist, but they are expensive. I wanted to see how far I could get with hobby servos, an Arduino and a 3D printer.</p>
+        <p>Stroke, arthritis and aging take grip strength from millions of Americans, which makes holding a cup or carrying a bag hard to do alone. Powered gloves and braces exist, but the Bioservo Carbonhand costs about $7,000 and the Myomo MyoPro $20,000 or more. The goal was a wearable device, built from student-available parts, that adds grip force when the user tries to squeeze.</p>
 
         <h2 style="font-size:var(--t-md);margin-top:2rem">How it works</h2>
-        <p>Each finger wears printed rings. Cables run from the rings along the back of the glove, like tendons, then through flexible sheaths to a printed housing that holds the servo motors and three cable spools. When a servo turns its spool, it reels in the cable and moves the fingers. There are three servos: one for the thumb, one for the index finger, and one that moves the middle, ring and pinky fingers together. An EMG sensor on the forearm picks up the muscle signal when the wearer tries to squeeze, and the Arduino reads it and drives the servos to close the hand. In testing, it detected 9 of 10 squeezes.</p>
+        <p>A MyoWare EMG sensor on the inner forearm reads the muscle signal when the wearer squeezes; a pressure sensor in the palm is a backup trigger. An ESP32 reads both and drives three MG996R servos: one for the middle, ring and pinky fingers together, one for the index finger and one for the thumb. Printed spools on the servos wind braided fishing line through bike-brake housing, around the wrist, to printed rings on the palm side of a work glove, so the fingers curl like they do with the body's own flexor tendons. Rubber bands on the back of the fingers open the hand again. The servos and electronics sit on a forearm plate, so the hand carries only the rings and line.</p>
+        <p>One button picks the grip (power, pinch or point) and the mode (assist, carry, or a rehab mode that counts reps). For safety, servos ramp in small steps and have angle limits, a toggle switch cuts all servo power, and a fingertip temperature sensor opens the hand at 45 °C.</p>
 
-        <h2 style="font-size:var(--t-md);margin-top:2rem">What I built</h2>
+        <h2 style="font-size:var(--t-md);margin-top:2rem">What I did</h2>
         <ul class="ticks">
-          <li>Designed every part in SOLIDWORKS: the servo housing, cable spools, finger rings and electronics enclosure</li>
-          <li>3D-printed them in PLA on the school's printers</li>
-          <li>Wired the Arduino, EMG sensor and servos on a breadboard, with a separate 4xAA pack powering the servos</li>
-          <li>Programmed the control logic that turns a muscle squeeze into servo motion</li>
-          <li>Assembled and tested a working prototype</li>
+          <li>Modeled the forearm plate, servo tray, spools, finger rings, palm anchor and electronics box in SOLIDWORKS</li>
+          <li>Printed a 2 h 46 min fit-test plate to confirm every key size before the long prints, and redesigned the forearm plate as a ladder frame to cut its print time from about 14 h to 7 h with no supports</li>
+          <li>Built the circuit one part at a time on a breadboard, then soldered it to a perfboard, with the servos on their own 4×AA pack so current spikes can't reset the ESP32</li>
+          <li>Wrote the firmware in C++: startup calibration of the muscle signal, three grip types, three modes, automatic fallback to the palm sensor and the heat-release cutoff</li>
+          <li>Logged 82 problems during the build and fixed or designed out 59 of them</li>
+        </ul>
+
+        <h2 style="font-size:var(--t-md);margin-top:2rem">Results</h2>
+        <p>The muscle trigger caught 18 of 20 test squeezes (90%): at rest the sensor reads about 50 to 100, and a squeeze averages about 1,012, roughly ten times higher. Every printed part fit, and all three servos ran on battery without resetting the controller. On the bench, the index finger and thumb closed and opened on command. The three-finger grip closes only weakly because one servo pulling three fingers doesn't get enough cable travel.</p>
+
+        <h2 style="font-size:var(--t-md);margin-top:2rem">What's next</h2>
+        <ul class="ticks">
+          <li>A 50 mm grip spool and a floating pulley so the three fingers share the pull</li>
+          <li>Mount the servo tray and anchor on the forearm so it can be worn, then test holding a filled water bottle</li>
+          <li>Wrist twist through a gear reduction, and one rechargeable battery with a custom circuit board</li>
         </ul>
 
       </div>
       <dl class="spec">
-        <div><dt>Input</dt><dd>EMG muscle sensor</dd></div>
-        <div><dt>Squeeze detection</dt><dd>9 of 10 in testing</dd></div>
-        <div><dt>Cable travel (measured)</dt><dd>Index 50 mm, grip 60 mm, thumb 35 mm</dd></div>
-        <div><dt>Controller</dt><dd>Arduino</dd></div>
-        <div><dt>Actuation</dt><dd>3 servos, cable-driven</dd></div>
+        <div><dt>Powered motions</dt><dd>3: grip, index, thumb</dd></div>
+        <div><dt>Input</dt><dd>EMG muscle sensor, palm pressure sensor backup</dd></div>
+        <div><dt>Squeeze detection</dt><dd>18 of 20 (90%)</dd></div>
+        <div><dt>Controller</dt><dd>ESP32, C++</dd></div>
+        <div><dt>Actuation</dt><dd>3 MG996R servos, tendon cables</dd></div>
         <div><dt>CAD</dt><dd>SOLIDWORKS</dd></div>
-        <div><dt>Parts cost</dt><dd>About $20</dd></div>
-        <div><dt>Structure</dt><dd>3D-printed parts</dd></div>
-        <div><dt>Servo power</dt><dd>4xAA pack</dd></div>
-        <div><dt>Revision</dt><dd>v3</dd></div>
+        <div><dt>Parts cost</dt><dd>About $130</dd></div>
+        <div><dt>Power</dt><dd>USB bank for logic, 4×AA for servos</dd></div>
+        <div><dt>Safety</dt><dd>Servo ramping, kill switch, 45 °C release</dd></div>
         <div><dt>Printer</dt><dd>Creality Ender-3 V3 SE</dd></div>
-        <div><dt>Material</dt><dd>PLA, 0.2 mm layers</dd></div>
-        <div><dt>Status</dt><dd>Working prototype since Dec 2026, still improving</dd></div>
+        <div><dt>Material</dt><dd>PLA, about 240 g</dd></div>
+        <div><dt>Status</dt><dd>Bench-tested Dec 2026; grip upgrade in progress</dd></div>
       </dl>
     </article>
 
@@ -111,7 +121,7 @@
 
     <div class="proj-section">
       <h2>What went wrong</h2>
-      <p>Not every print made it. Some runs failed partway through and turned into a tangle of filament, which cost me hours of print time and plastic.</p>
+      <p>Not every print made it. Early runs failed partway through and turned into a tangle of filament because infill printing at 180 mm/s shook parts off the bed. Copying the settings of a print that worked on the same printer (190 °C nozzle, 55 °C bed, infill slowed to 80 mm/s, brims) fixed it, and the fit tests then printed clean. A homemade gel glove also tore apart under about 30 N per tendon, so the final build uses a coated work glove with a no-sew mount.</p>
       <div class="proj-media">
         <figure><img src="../assets/images/exo/failed-print.jpg" alt="Tangle of loose filament hanging from the printer nozzle after a failed print" loading="lazy" width="900" height="1200"><figcaption>Failed print, filament stuck to the nozzle</figcaption></figure>
         <figure><img src="../assets/images/exo/failed-print-2.jpg" alt="Failed print debris left on the printer bed" loading="lazy" width="900" height="1200"><figcaption>What was left on the bed</figcaption></figure>

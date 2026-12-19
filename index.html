@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Hamza Amam | Mechanical Engineering Student</title>
-<meta name="description" content="Hamza Amam is a mechanical engineering student at the University of South Carolina working in SOLIDWORKS, Creo, Arduino, Python and MATLAB. Seeking Summer 2027 internships.">
+<meta name="description" content="Hamza Amam is a mechanical engineering student at the University of South Carolina working in SOLIDWORKS, Creo, ESP32/Arduino, Python and MATLAB. Seeking Summer 2027 internships.">
 <meta property="og:title" content="Hamza Amam | Mechanical Engineering Student">
 <meta property="og:description" content="CAD design, simulation, and hands-on builds. Seeking Summer 2027 internships in automotive, aerospace, manufacturing, robotics and product design.">
 <meta property="og:url" content="https://hamzaamam.com">
@@ -116,23 +116,23 @@
 
     <article class="feature" data-tags="build code">
       <div class="feature-body">
-        <p class="meta">SOLIDWORKS · Arduino · 3D printing · Personal project, Sep 2026 to present</p>
+        <p class="meta">SOLIDWORKS · ESP32 · C++ · 3D printing · Sep 2026 to present</p>
         <h3>GripAssist: EMG-controlled hand exoskeleton</h3>
-        <p>A tendon-driven glove for people with limited hand function, built for about $20 in parts. An EMG sensor reads the wearer's forearm muscles, and three servos reel in cables to close the thumb, the index finger and the other three fingers. I designed every part in SOLIDWORKS, and the prototype works.</p>
+        <p>A glove with three powered motions that adds grip strength for people with weak hands, built from about $130 in parts. A forearm EMG sensor caught 18 of 20 test squeezes, and an ESP32 drives three servos that pull tendon lines to curl the fingers.</p>
         <ul class="ticks">
-          <li>Designed the servo housing, spools, rings and enclosure in SOLIDWORKS and 3D-printed them</li>
-          <li>Wired the Arduino, EMG sensor and servos</li>
-          <li>Programmed the control logic that turns a muscle squeeze into servo motion</li>
+          <li>Modeled the forearm plate, servo tray, spools and finger rings in SOLIDWORKS; a ladder-frame redesign cut the plate's print from 14 h to 7 h</li>
+          <li>Wired and soldered a two-supply circuit so servo current spikes can't reset the controller</li>
+          <li>Wrote C++ firmware with muscle-signal calibration, three grip types and a 45 °C heat-release cutoff; logged 82 build problems and fixed 59</li>
         </ul>
         <a class="link" href="projects/hand-exoskeleton.html">See photos, video and the full build</a>
       </div>
       <dl class="spec">
-        <div><dt>Input</dt><dd>EMG muscle sensor</dd></div>
-        <div><dt>Controller</dt><dd>Arduino</dd></div>
-        <div><dt>Actuation</dt><dd>3 servos, cable-driven</dd></div>
-        <div><dt>Parts cost</dt><dd>About $20</dd></div>
-        <div><dt>Structure</dt><dd>3D-printed parts</dd></div>
-        <div><dt>Status</dt><dd>Working prototype since Dec 2026, still improving</dd></div>
+        <div><dt>Input</dt><dd>EMG sensor, palm pressure backup</dd></div>
+        <div><dt>Controller</dt><dd>ESP32</dd></div>
+        <div><dt>Actuation</dt><dd>3 servos, tendon cables</dd></div>
+        <div><dt>Parts cost</dt><dd>About $130</dd></div>
+        <div><dt>Squeeze detection</dt><dd>18 of 20 (90%)</dd></div>
+        <div><dt>Status</dt><dd>Bench-tested Dec 2026; grip upgrade in progress</dd></div>
       </dl>
     </article>
 
@@ -302,7 +302,7 @@
         </ul>
         <h4>Recognition</h4>
         <ul class="plain">
-          <li>1st place, Technology Student Association State Mechanical Engineering Competition</li>
+          <li>1st place, Technology Student Association State Mechanical Engineering Competition (middle school)</li>
         </ul>
         <h4>Organizations</h4>
         <ul class="plain">
